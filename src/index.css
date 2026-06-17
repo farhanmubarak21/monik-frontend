@@ -1,0 +1,45 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --pln-teal:     #0f766e;
+  --pln-teal-dk:  #0d5c57;
+  --pln-blue:     #0284c7;
+  --pln-blue-dk:  #0369a1;
+  --pln-grad:     linear-gradient(135deg, #0f766e, #0284c7);
+  --pln-grad-btn: linear-gradient(to right, #0f766e, #0284c7);
+  --pln-sidebar:  linear-gradient(180deg, #0f766e 0%, #0369a1 100%);
+}
+
+/* ── Scrollbar tipis ── */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* ── Utility class PLN ── */
+@layer components {
+  .btn-pln {
+    @apply text-white font-semibold rounded-xl px-4 py-2 text-sm transition shadow-sm;
+    background: var(--pln-grad-btn);
+  }
+  .btn-pln:hover {
+    background: linear-gradient(to right, #0d5c57, #0369a1);
+  }
+  .btn-pln:disabled {
+    @apply bg-gray-200 text-gray-400 cursor-not-allowed shadow-none;
+    background: none;
+  }
+
+  .sidebar-pln {
+    background: var(--pln-sidebar);
+  }
+
+  .badge-pln {
+    @apply text-white text-xs font-bold px-2 py-0.5 rounded-full;
+    background: var(--pln-grad-btn);
+  }
+}
