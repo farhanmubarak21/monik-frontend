@@ -69,7 +69,7 @@ export default function RiwayatAdmin() {
     try {
       const token = localStorage.getItem("token") || sessionStorage.getItem("token");
       const res   = await fetch(
-        `${import.meta.env.VITE_API_URL?.replace("/api","") || "http://localhost:5000"}/api/riwayat/export`,
+        `${import.meta.env.VITE_API_URL?.replace("/api","") || "https://monik-backend-production.up.railway.app"}/api/riwayat/export`,
         { headers: { Authorization: `Bearer ${token}` } }
       );
       if (!res.ok) throw new Error("Gagal export");
