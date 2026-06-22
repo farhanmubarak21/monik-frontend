@@ -73,12 +73,12 @@ export default function DashboardAdmin() {
       {/* KENDARAAN */}
       <div>
         <p className="text-[10px] font-semibold text-gray-400 uppercase tracking-widest mb-2 px-1">
-          Kendaraan
+          Vehicle
         </p>
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-2 lg:gap-3">
-          <StatCard icon={Car}        label="Total Kendaraan"  value={stats?.totalMobil}    sub="Semua armada"         loading={loading} colorClass="text-teal-700"    bgClass="bg-teal-50"    borderClass="border-teal-100" />
-          <StatCard icon={CheckCheck} label="Tersedia"         value={stats?.mobilTersedia} sub="Siap digunakan"       loading={loading} colorClass="text-emerald-600" bgClass="bg-emerald-50" borderClass="border-emerald-100" />
-          <StatCard icon={Car}        label="Sedang Dipinjam"  value={stats?.mobilTerpakai} sub="Sedang digunakan"     loading={loading} colorClass="text-red-500"     bgClass="bg-red-50"     borderClass="border-red-100" />
+          <StatCard icon={Car}        label="Total Vehicle"  value={stats?.totalMobil}    sub="Semua armada"         loading={loading} colorClass="text-teal-700"    bgClass="bg-teal-50"    borderClass="border-teal-100" />
+          <StatCard icon={CheckCheck} label="Available"         value={stats?.mobilTersedia} sub="Siap digunakan"       loading={loading} colorClass="text-emerald-600" bgClass="bg-emerald-50" borderClass="border-emerald-100" />
+          <StatCard icon={Car}        label="In Use"  value={stats?.mobilTerpakai} sub="Sedang digunakan"     loading={loading} colorClass="text-red-500"     bgClass="bg-red-50"     borderClass="border-red-100" />
         </div>
       </div>
 
@@ -88,9 +88,9 @@ export default function DashboardAdmin() {
           Peminjaman
         </p>
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-2 lg:gap-3">
-          <StatCard icon={ClipboardList} label="Menunggu Persetujuan" value={stats?.pengajuanMenunggu} sub="Perlu ditinjau"      loading={loading} colorClass="text-yellow-600"  bgClass="bg-yellow-50"  borderClass="border-yellow-100" />
-          <StatCard icon={TrendingUp}    label="Kembali Bulan Ini"    value={stats?.selesaiBulanIni}  sub="Berhasil dikembalikan" loading={loading} colorClass="text-emerald-600" bgClass="bg-emerald-50" borderClass="border-emerald-100" />
-          <StatCard icon={Bell}          label="Notifikasi Baru"      value={stats?.notifBaru}        sub="24 jam terakhir"       loading={loading} colorClass="text-orange-500"  bgClass="bg-orange-50"  borderClass="border-orange-100" />
+          <StatCard icon={ClipboardList} label="Pending Approval" value={stats?.pengajuanMenunggu} sub="Perlu ditinjau"      loading={loading} colorClass="text-yellow-600"  bgClass="bg-yellow-50"  borderClass="border-yellow-100" />
+          <StatCard icon={TrendingUp}    label="Peminjaman Bulan Ini"    value={stats?.selesaiBulanIni}  sub="Berhasil dikembalikan" loading={loading} colorClass="text-emerald-600" bgClass="bg-emerald-50" borderClass="border-emerald-100" />
+          <StatCard icon={Bell}          label="New Notifications"      value={stats?.notifBaru}        sub="24 jam terakhir"       loading={loading} colorClass="text-orange-500"  bgClass="bg-orange-50"  borderClass="border-orange-100" />
         </div>
       </div>
 
